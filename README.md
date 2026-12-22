@@ -5,7 +5,7 @@ MEIMAO-A 组织维护的 ShutdownTimer 定制版。自 `v1.3.0.0` 起，FolderGu
 - 当前版本：`v1.3.0.0`（构建配置 `CustomBuild=true` / `-Custom`）
 - 仓库：<https://github.com/MEIMAO-A/ShutdownTimer-Custom>
 - 更新渠道：`Custom`
-- 旧仓库 `MEIMAOA/ShutdownTimer-Custom` 的源码、标签和全部 13 个历史 Release（15 个资产）已迁移到本仓库，旧仓库仅归档保留。
+- 原仓库 `MEIMAOA/ShutdownTimer-Custom` 的源码、标签和全部 13 个历史 Release（15 个资产）已迁移到本仓库；原仓库已取消归档并同步接收本版本的提交、标签与 Release，两处均可获取并构建最新定制版。
 
 ## 内置 FolderGuard
 
